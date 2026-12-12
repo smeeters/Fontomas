@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "name": "Gestion des styles de texte",
+  "description": "Modifier les styles de texte de la bibliothèque du fichier",
+  "code": "plugin.js",
+  "permissions": ["content:read", "library:read", "library:write"]
+}
