@@ -1,0 +1,26 @@
+/* Dictionnaire FR/EN. Anglais par défaut, français si le navigateur est en français ; le choix est mémorisé. */
+const DICT = {
+  en: {
+    all: 'Select all', count: '{n} selected of {total}', bulkFont: 'Font for selection', size: 'Size', apply: 'Apply to selection',
+    search: 'Search a style or a font', 'col.name': 'Name', 'col.font': 'Font', 'col.weight': 'Weight', 'col.fontSize': 'Size',
+    'col.lineHeight': 'Line height', 'col.letterSpacing': 'Letter spacing', cancel: 'Discard changes', update: 'Update styles',
+    select: 'Select', missing: 'Missing font', choose: 'Choose', nogroup: 'No group', keep: 'Keep weight',
+    pickFont: 'Pick a font from the list.', pending: 'Pending changes: click “Update styles”.',
+    done: '{n} style(s) updated.', failed: 'Not changed:', fontRequired: 'choose a font or weight'
+  },
+  fr: {
+    all: 'Tout sélectionner', count: '{n} sélectionné(s) sur {total}', bulkFont: 'Police pour la sélection', size: 'Taille', apply: 'Appliquer à la sélection',
+    search: 'Rechercher un style ou une police', 'col.name': 'Nom', 'col.font': 'Police', 'col.weight': 'Graisse', 'col.fontSize': 'Taille',
+    'col.lineHeight': 'Interligne', 'col.letterSpacing': 'Interlettrage', cancel: 'Annuler les modifications', update: 'Mettre à jour les styles',
+    select: 'Sélectionner', missing: 'Police introuvable', choose: 'Choisir', nogroup: 'Sans groupe', keep: 'Garder la graisse',
+    pickFont: 'Choisissez une police dans la liste.', pending: 'Modifications en attente : cliquez sur « Mettre à jour les styles ».',
+    done: '{n} style(s) mis à jour.', failed: 'Non modifiés :', fontRequired: 'police ou graisse à choisir'
+  }
+};
+
+let lang = 'en';
+export const getLang = () => lang;
+export const setLang = (next) => { if (DICT[next]) lang = next; };
+export const detectLang = (nav) => String(nav || '').toLowerCase().startsWith('fr') ? 'fr' : 'en';
+export const t = (key, vars = {}) => (DICT[lang][key] || key).replace(/\{(\w+)\}/g, (_, k) => vars[k]);
+export { DICT };

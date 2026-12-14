@@ -1,0 +1,44 @@
+/* FontOmas — interface « Lanterne ». Polices embarquées (licence SIL OFL, voir fonts/). */
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-style:normal;font-display:swap;src:url(../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:"Jersey 10";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/jersey-10-latin-400-normal.woff2) format('woff2')}
+:root{
+  /* Nuit : neutres teintés violet ; la lumière (jaune des yeux du chat) désigne l'actif et l'action */
+  --night:#16141D; --surface:#1F1C29; --raised:#2A2636; --line:#3A3549;
+  --ink:#EEEBF5; --dim:#A9A2BC; --faint:#7A7390;
+  --lantern:#FFF487; --glow:rgba(255,244,135,.16);
+  --fail:#FF7A7A; --fail-bg:rgba(255,122,122,.13); --warn:#FFBE5C; --warn-bg:rgba(255,190,92,.13); --pass:#6BDDAA; --pass-bg:rgba(107,221,170,.12);
+  --pin:#D6246E;
+  --display:"Jersey 10","Arial Narrow",sans-serif; --body:"Atkinson Hyperlegible",system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%}
+body{background:var(--night);color:var(--ink);font:14px/1.4 var(--body);display:flex;flex-direction:column;overflow:hidden}
+button,input,select{font:inherit;color:inherit;min-width:0}
+:focus-visible{outline:2px solid var(--lantern);outline-offset:2px}
+.dim{color:var(--dim)}
+.top{display:flex;align-items:center;gap:10px;height:56px;flex:none;padding:0 14px 0 12px;border-bottom:1px solid var(--line)}
+.logo,.logo svg{width:34px;height:34px;display:block}
+.name{font:400 22px/1 var(--display);color:var(--lantern);letter-spacing:.02em}
+.lang{margin-left:auto;display:flex;border-radius:10px;background:var(--surface);padding:3px;border:1px solid var(--line)}
+.lang button{border:0;background:none;padding:4px 8px;border-radius:7px;font:700 11px var(--body);color:var(--dim)}
+.lang button[aria-pressed=true]{background:var(--lantern);color:var(--night)}
+.bar,footer{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 12px;flex:none}
+footer{border-top:1px solid var(--line)}
+main{flex:1;min-height:0;overflow:auto;padding:0 12px}
+input,select,button{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:6px 9px}
+button{cursor:pointer}
+button.primary{background:var(--lantern);border-color:var(--lantern);color:var(--night);font-weight:700}
+button:disabled{opacity:.4;cursor:default}
+#search{width:100%}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th{position:sticky;top:0;background:var(--night);text-align:left;color:var(--dim);padding:6px 3px;border-bottom:1px solid var(--line)}
+td{padding:3px;border-bottom:1px solid var(--line)}
+td input:not([type=checkbox]),td select{width:100%}
+input[type=checkbox]{accent-color:var(--lantern)}
+tr.group td{padding-top:12px;font-weight:700;cursor:pointer}
+.changed{border-color:var(--lantern);background:var(--glow)}
+.warn{border-color:var(--warn)}
+#msg{flex:1;color:var(--dim)}

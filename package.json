@@ -1,0 +1,14 @@
+{
+  "name": "fontomas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Text style manager for Penpot (FR/EN).",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build && vite build --config vite.plugin.config.js",
+    "test": "node test/plugin.test.js"
+  },
+  "devDependencies": { "@penpot/plugin-types": "^1.6.0", "vite": "^8.3.8" },
+  "license": "UNLICENSED"
+}

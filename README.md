@@ -1,9 +1,27 @@
-# Gestion des styles de texte (plugin Penpot)
+# FontOmas
 
-Modifie les styles de texte de la bibliothèque du fichier ouvert.
+Plugin Penpot pour gérer tous les styles de texte de la bibliothèque dans un seul tableau. Disponible en français et en anglais ([read in English](README.en.md)).
 
 ## Installation
 
-URL du manifest : à compléter une fois le plugin hébergé.
+- [ ] Dans Penpot : `Ctrl + Alt + P` → coller `https://smeeters.github.io/Fontomas/manifest.json` → Installer
 
-Version 0.1
+## Utilisation
+
+- [ ] Ouvrir le fichier qui contient les styles
+- [ ] Modifier directement les champs du tableau, ou cocher plusieurs styles et utiliser « Appliquer à la sélection »
+- [ ] Cliquer sur « Mettre à jour les styles » : rien n'est écrit avant
+
+## Limites
+
+- Seules les polices disponibles dans Penpot sont proposées
+- Pas de description des styles ni de liaison à des tokens
+
+## Développement
+
+- [ ] `npm install`, puis `npm run build` (sortie dans `docs/`, servie par GitHub Pages)
+- [ ] `npm test`
+
+## Version
+
+1.0.0

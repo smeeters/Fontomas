@@ -1,0 +1,8 @@
+{
+  "name": "FontOmas",
+  "description": "Manage all the text styles of your Penpot library in one table: font, weight, size, line height, letter spacing and name. Available in English and French.",
+  "version": 2,
+  "code": "plugin.js",
+  "icon": "icon.png",
+  "permissions": ["content:read", "library:write", "allow:localstorage"]
+}
