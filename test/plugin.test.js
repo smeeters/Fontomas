@@ -21,3 +21,11 @@ setTimeout(() => {
   assert.strictEqual(last.result.count, 1);
   console.log('OK');
 }, 300);
+
+const { suggest, isBroken } = await import('../src/fonts.js');
+const list = [{ id: 'new', name: 'Roboto', variants: [{ id: 'reg', weight: '400', style: 'normal' }] }];
+const lost = { fontId: 'custom-old', variantId: 'x', family: 'Roboto', weight: '400', style: 'normal' };
+assert.ok(isBroken(list, lost.fontId, lost.variantId));
+assert.strictEqual(suggest(list, lost).variant.id, 'reg');
+assert.strictEqual(suggest(list, { ...lost, weight: '900' }), null);
+console.log('OK fonts');

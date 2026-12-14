@@ -9,11 +9,12 @@ Plugin Penpot pour gérer tous les styles de texte de la bibliothèque dans un s
 ## Utilisation
 
 - [ ] Ouvrir le fichier qui contient les styles
-- [ ] Modifier directement les champs du tableau, ou cocher plusieurs styles et utiliser « Appliquer à la sélection »
+- [ ] Modifier directement les champs du tableau, ou cocher plusieurs styles et utiliser « Appliquer »
 - [ ] Cliquer sur « Mettre à jour les styles » : rien n'est écrit avant
 
 ## Limites
 
+- Les aperçus des polices Google sont chargés depuis Google Fonts (seul le nom de la police est envoyé)
 - Seules les polices disponibles dans Penpot sont proposées
 - Pas de description des styles ni de liaison à des tokens
 
@@ -24,4 +25,4 @@ Plugin Penpot pour gérer tous les styles de texte de la bibliothèque dans un s
 
 ## Version
 
-1.0.0
+1.1.0

@@ -11,32 +11,30 @@
     <button data-l="en" aria-pressed="true">EN</button>
     <button data-l="fr" aria-pressed="false">FR</button>
   </div>
-  <button id="update" class="primary"></button>
+  <button id="update" class="primary" disabled></button>
+  <span id="truck" aria-hidden="true"></span>
 </header>
-<div class="bar">
+<div class="stats" id="stats"></div>
+<div class="tools">
+  <div class="search"><span id="lens" aria-hidden="true"></span><input id="search" type="search" data-i18n-ph="search"></div>
   <button id="all" data-i18n="all"></button>
-  <span id="count" class="dim"></span>
+  <button id="cancel" data-i18n="cancel" disabled></button>
 </div>
-<div class="bar">
-  <input id="font" list="fonts" data-i18n-ph="bulkFont">
-  <select id="variant" aria-label="Weight"></select>
-  <input id="fontSize" size="7" data-i18n-ph="size">
-  <input id="lineHeight" size="11" data-i18n-ph="col.lineHeight">
-  <input id="letterSpacing" size="13" data-i18n-ph="col.letterSpacing">
-  <button id="apply" data-i18n="apply"></button>
-</div>
-<div class="bar"><input id="search" type="search" data-i18n-ph="search"></div>
 <main>
-  <table>
-    <colgroup><col style="width:30px"><col><col style="width:22%"><col style="width:17%"><col style="width:70px"><col style="width:95px"><col style="width:115px"></colgroup>
-    <thead><tr><th></th><th data-i18n="col.name"></th><th data-i18n="col.font"></th><th data-i18n="col.weight"></th><th data-i18n="col.fontSize"></th><th data-i18n="col.lineHeight"></th><th data-i18n="col.letterSpacing"></th></tr></thead>
-    <tbody id="list"></tbody>
-  </table>
+  <div class="grid head" id="head"></div>
+  <div id="list"></div>
 </main>
-<footer>
-  <div id="msg" role="status" aria-live="polite"></div>
-  <button id="cancel" data-i18n="cancel"></button>
-</footer>
+<div id="msg" role="status" aria-live="polite"></div>
+<div id="dock">
+  <b id="count"></b>
+  <input id="font" list="fonts" data-i18n-ph="bulkFont">
+  <select id="variant"></select>
+  <input id="fontSize" size="6" data-i18n-ph="col.fontSize">
+  <input id="lineHeight" size="9" data-i18n-ph="col.lineHeight">
+  <input id="letterSpacing" size="11" data-i18n-ph="col.letterSpacing">
+  <button id="apply" data-i18n="apply"></button>
+  <button id="none">✕</button>
+</div>
 <datalist id="fonts"></datalist>
 <script type="module" src="/src/main.js"></script>
 </body>

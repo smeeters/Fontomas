@@ -9,11 +9,12 @@ Penpot plugin to manage all the text styles of your library in a single table. A
 ## Use
 
 - [ ] Open the file that holds the styles
-- [ ] Edit the fields in the table, or tick several styles and use “Apply to selection”
+- [ ] Edit the fields in the table, or tick several styles and use “Apply”
 - [ ] Click “Update styles”: nothing is written before that
 
 ## Limits
 
+- Google font previews are loaded from Google Fonts (only the font name is sent)
 - Only fonts available in Penpot are offered
 - No style descriptions and no token binding
 
@@ -24,4 +25,4 @@ Penpot plugin to manage all the text styles of your library in a single table. A
 
 ## Version
 
-1.0.0
+1.1.0
