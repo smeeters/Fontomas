@@ -25,4 +25,4 @@ Penpot plugin to manage all the text styles of your library in a single table. A
 
 ## Version
 
-1.1.0
+1.1.1

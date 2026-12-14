@@ -82,7 +82,7 @@ function renderStats() {
   }).join('');
   const n = Object.keys(pending).length;
   $('update').disabled = $('cancel').disabled = !n;
-  $('update').innerHTML = icon('up') + esc(t('update') + (n ? ` (${n})` : ''));
+  $('update').textContent = t('update') + (n ? ` (${n})` : '');
   $('count').textContent = t('count', { n: selected.size });
   $('dock').classList.toggle('on', selected.size > 0);
 }
