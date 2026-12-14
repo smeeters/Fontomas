@@ -6,7 +6,7 @@ const DICT = {
     'col.lineHeight': 'Line height', 'col.letterSpacing': 'Letter spacing', cancel: 'Discard changes', update: 'Update styles',
     select: 'Select', missing: 'Missing font', choose: 'Choose', nogroup: 'No group', keep: 'Keep weight',
     pickFont: 'Pick a font from the list.', pending: 'Pending changes: click “Update styles”.',
-    done: '{n} style(s) updated.', 'stat.styles': 'styles', 'stat.fonts': 'fonts', 'stat.missing': 'missing', 'stat.changed': 'changed', preview: 'Preview', replace: 'Replace with', unselect: 'Clear selection', empty: 'No matching style.', failed: 'Not changed:', fontRequired: 'choose a font or weight'
+    done: '{n} style(s) updated.', 'stat.styles': 'Styles', 'stat.fonts': 'Fonts', 'stat.missing': 'Missing', 'stat.changed': 'Changed', 'stat.styles.help': 'All the text styles in the library', 'stat.fonts.help': 'Different fonts used by the styles', 'stat.missing.help': 'Styles whose font or weight is lost', 'stat.changed.help': 'Changes waiting for an update', preview: 'Preview', replace: 'Replace with', unselect: 'Clear selection', empty: 'No matching style.', failed: 'Not changed:', fontRequired: 'choose a font or weight'
   },
   fr: {
     all: 'Tout sélectionner', count: '{n} sélectionné(s)', bulkFont: 'Police pour la sélection', size: 'Taille', apply: 'Appliquer',
@@ -14,7 +14,7 @@ const DICT = {
     'col.lineHeight': 'Interligne', 'col.letterSpacing': 'Interlettrage', cancel: 'Annuler les modifications', update: 'Mettre à jour les styles',
     select: 'Sélectionner', missing: 'Police introuvable', choose: 'Choisir', nogroup: 'Sans groupe', keep: 'Garder la graisse',
     pickFont: 'Choisissez une police dans la liste.', pending: 'Modifications en attente : cliquez sur « Mettre à jour les styles ».',
-    done: '{n} style(s) mis à jour.', 'stat.styles': 'styles', 'stat.fonts': 'polices', 'stat.missing': 'introuvables', 'stat.changed': 'modifiés', preview: 'Aperçu', replace: 'Remplacer par', unselect: 'Désélectionner', empty: 'Aucun style ne correspond.', failed: 'Non modifiés :', fontRequired: 'police ou graisse à choisir'
+    done: '{n} style(s) mis à jour.', 'stat.styles': 'Styles', 'stat.fonts': 'Polices', 'stat.missing': 'Introuvables', 'stat.changed': 'Modifiés', 'stat.styles.help': 'Tous les styles de texte de la bibliothèque', 'stat.fonts.help': 'Polices différentes utilisées par les styles', 'stat.missing.help': 'Styles dont la police ou la graisse est perdue', 'stat.changed.help': 'Changements en attente de mise à jour', preview: 'Aperçu', replace: 'Remplacer par', unselect: 'Désélectionner', empty: 'Aucun style ne correspond.', failed: 'Non modifiés :', fontRequired: 'police ou graisse à choisir'
   }
 };
 

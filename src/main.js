@@ -69,16 +69,16 @@ function row(s, index) {
 
 function renderStats() {
   const cards = [
-    ['all', 'layers', styles.length, 'stat.styles', 'var(--blue)'],
-    ['fonts', 'font', new Set(styles.map((s) => current(s, 'fontId'))).size, 'stat.fonts', 'var(--pass)'],
-    ['bad', 'warn', styles.filter(broken).length, 'stat.missing', 'var(--warn)'],
-    ['mod', 'pen', Object.keys(pending).length, 'stat.changed', 'var(--lantern)']
+    ['all', 'layers', styles.length, 'stat.styles'],
+    ['fonts', 'font', new Set(styles.map((s) => current(s, 'fontId'))).size, 'stat.fonts'],
+    ['bad', 'warn', styles.filter(broken).length, 'stat.missing'],
+    ['mod', 'pen', Object.keys(pending).length, 'stat.changed']
   ];
-  $('stats').innerHTML = cards.map(([key, name, n, label, color]) => {
-    const body = `<i>${icon(name)}</i><b>${n}</b><span>${esc(t(label))}</span>`;
+  $('stats').innerHTML = cards.map(([key, name, n, label]) => {
+    const body = `${icon(name)}<b>${esc(t(label))} (${n})</b><span>${esc(t(label + '.help'))}</span>`;
     return key === 'fonts'
-      ? `<div class="stat" style="--c:${color}">${body}</div>`
-      : `<button class="stat" style="--c:${color}" data-f="${key}" aria-pressed="${filter === key}">${body}</button>`;
+      ? `<div class="stat">${body}</div>`
+      : `<button class="stat" data-f="${key}" aria-pressed="${filter === key}">${body}</button>`;
   }).join('');
   const n = Object.keys(pending).length;
   $('update').disabled = $('cancel').disabled = !n;
