@@ -79,11 +79,18 @@ select{appearance:none;-webkit-appearance:none;padding-right:30px;text-overflow:
 #dock b{font:400 21px var(--display);color:var(--lantern)}
 #dock{flex-wrap:wrap}
 #dock #variant{width:150px}
-#dock #font{width:130px}
-#dock #lineHeight,#dock #letterSpacing{width:100px}
+#dock #font{width:190px}
+#dock #lineHeight{width:110px}#dock #letterSpacing{width:130px}
 #dock #fontSize{width:64px}
 #msg{position:fixed;top:64px;right:16px;z-index:6;max-width:70vw;padding:8px 14px;border-radius:10px;background:var(--raised);border:1px solid var(--line);font-weight:700;opacity:0;pointer-events:none;transition:.3s}
 #msg.on{opacity:1}
 #msg.ok{background:var(--pass);border-color:var(--pass);color:var(--night)}
+.mode{display:flex;border-radius:10px;background:var(--surface);padding:3px;border:1px solid var(--line);flex:none}
+.mode button{border:0;background:none;padding:5px 14px;border-radius:7px;font:700 13px var(--body);color:var(--dim)}
+.mode button[aria-pressed=true]{background:var(--lantern);color:var(--night)}
+.tgrid{grid-template-columns:20px 52px minmax(150px,1.3fr) minmax(90px,.7fr) minmax(170px,1.4fr);min-width:640px}
+.tgrid .set{color:var(--dim);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mode-tokens #variant,.mode-tokens #fontSize,.mode-tokens #lineHeight,.mode-tokens #letterSpacing{display:none}
+.row input[readonly]{color:var(--dim);border-style:dashed}
 @media(max-width:620px){.stats{grid-template-columns:1fr 1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

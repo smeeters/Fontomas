@@ -25,4 +25,4 @@ Plugin Penpot pour gérer tous les styles de texte de la bibliothèque dans un s
 
 ## Version
 
-1.1.3
+1.2.0
